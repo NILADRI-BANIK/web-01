@@ -1,0 +1,115 @@
+.choose-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.choose-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.choose-title {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.choose-subtitle {
+    font-size: 1.2rem;
+    color: #5a6b7c;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.choose-divider {
+    height: 4px;
+    width: 80px;
+    background: linear-gradient(to right, #3498db, #2c3e50);
+    margin: 20px auto;
+    border-radius: 2px;
+}
+
+.choose-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.choose-feature {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.choose-feature:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.feature-header {
+    padding: 25px 25px 15px;
+    background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+    color: white;
+}
+
+.feature-title {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.feature-icon {
+    margin-right: 12px;
+    font-size: 1.8rem;
+}
+
+.feature-content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+.feature-description {
+    color: #5a6b7c;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+/* Animation for elements on scroll */
+.choose-feature {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.choose-feature.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .choose-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .choose-title {
+        font-size: 2.2rem;
+    }
+    
+    .choose-subtitle {
+        font-size: 1.1rem;
+    }
+}

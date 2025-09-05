@@ -1,0 +1,172 @@
+/* Navbar Styles */
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background-color: white;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.nav-logo-container {
+    flex: 1;
+}
+
+.nav-logo-container img {
+    height: 40px;
+}
+
+.navbar-links-container {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+.navbar-links-container a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.3s;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.navbar-links-container a:hover {
+    color: #3b82f6;
+}
+
+.dropdown-arrow {
+    font-size: 0.6rem;
+    color: #94a3b8;
+}
+
+.navbar-buttons-container {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-left: 1rem;
+}
+
+.nav-button {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+    border: none;
+}
+
+.host-button {
+    background-color: #f1f5f9;
+    color: #475569;
+}
+
+.host-button:hover {
+    background-color: #e2e8f0;
+    transform: translateY(-2px);
+}
+
+.candidate-button {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.candidate-button:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.login-button {
+    background-color: transparent;
+    color: #3b82f6;
+    border: 1px solid #3b82f6 !important;
+}
+
+.login-button:hover {
+    background-color: rgba(59, 130, 246, 0.1);
+    transform: translateY(-2px);
+}
+
+.navbar-menu-container {
+    display: none;
+    font-size: 1.8rem;
+    color: #64748b;
+    cursor: pointer;
+}
+
+/* Drawer menu styles */
+.MuiDrawer-paper {
+    border-radius: 12px 0 0 12px;
+    margin-top: 10px;
+    margin-right: 10px;
+    height: calc(100% - 20px);
+}
+
+.MuiListItemButton-root {
+    padding: 12px 16px;
+}
+
+.MuiListItemIcon-root {
+    min-width: 40px !important;
+    color: #64748b;
+}
+
+.MuiListItemText-primary {
+    font-weight: 500;
+    color: #334155;
+}
+
+.mobile-nav-buttons {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 0.8rem;
+}
+
+.mobile-nav-buttons .nav-button {
+    width: 100%;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .navbar-links-container {
+        gap: 1.2rem;
+    }
+    
+    .nav-button {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar-links-container a {
+        font-size: 0.9rem;
+    }
+    
+    .nav-button {
+        padding: 0.5rem 0.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-links-container {
+        display: none;
+    }
+    
+    .navbar-menu-container {
+        display: block;
+    }
+    
+    .navbar-container {
+        padding: 1rem 1.5rem;
+    }
+}
